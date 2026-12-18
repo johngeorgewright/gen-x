@@ -1677,7 +1677,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@gen-x/generator", "workspace:packages/generator"],
             ["@types/jest", "npm:29.5.14"],
             ["@types/prettier", "npm:2.7.3"],
-            ["@types/rimraf", "npm:3.0.2"],
+            ["@types/rimraf", "npm:4.0.5"],
             ["@types/yeoman-generator", "npm:5.2.14"],
             ["change-case", "npm:4.1.2"],
             ["jest", "virtual:a5472719d0640dad1142a4632100760ad47fb7258a0bbb640f6b661d39a3d2bd1e5d0815bf1a6554f4dc88ace0f80503cb2c5e00bda4ec2c92c1b67ab1fa05e2#npm:29.7.0"],
@@ -1851,6 +1851,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
               "wrap-ansi",
               "npm:7.0.0"
             ]]
+          ],
+          "linkType": "HARD",
+        }]
+      ]],
+      ["@isaacs/nonrecursive-glob-match", [
+        ["npm:1.1.9", {
+          "packageLocation": "./.yarn/cache/@isaacs-nonrecursive-glob-match-npm-1.1.9-04d4a990b3-7e65d9e74c.zip/node_modules/@isaacs/nonrecursive-glob-match/",
+          "packageDependencies": [
+            ["@isaacs/nonrecursive-glob-match", "npm:1.1.9"]
           ],
           "linkType": "HARD",
         }]
@@ -4969,12 +4978,11 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]
       ]],
       ["@types/rimraf", [
-        ["npm:3.0.2", {
-          "packageLocation": "./.yarn/cache/@types-rimraf-npm-3.0.2-dd6eb5de99-b47fa302f4.zip/node_modules/@types/rimraf/",
+        ["npm:4.0.5", {
+          "packageLocation": "./.yarn/cache/@types-rimraf-npm-4.0.5-3a9c9f205f-8c7201ff0e.zip/node_modules/@types/rimraf/",
           "packageDependencies": [
-            ["@types/rimraf", "npm:3.0.2"],
-            ["@types/glob", "npm:7.1.4"],
-            ["@types/node", "npm:16.10.3"]
+            ["@types/rimraf", "npm:4.0.5"],
+            ["rimraf", "npm:6.1.5"]
           ],
           "linkType": "HARD",
         }]
@@ -5853,6 +5861,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["balanced-match", "npm:1.0.2"]
           ],
           "linkType": "HARD",
+        }],
+        ["npm:4.0.4", {
+          "packageLocation": "./.yarn/cache/balanced-match-npm-4.0.4-fd666b3c7f-fb07bb66a0.zip/node_modules/balanced-match/",
+          "packageDependencies": [
+            ["balanced-match", "npm:4.0.4"]
+          ],
+          "linkType": "HARD",
         }]
       ]],
       ["base", [
@@ -6039,6 +6054,14 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [
             ["brace-expansion", "npm:2.0.1"],
             ["balanced-match", "npm:1.0.2"]
+          ],
+          "linkType": "HARD",
+        }],
+        ["npm:5.1.6", {
+          "packageLocation": "./.yarn/cache/brace-expansion-npm-5.1.6-6590db06a6-f9422d8213.zip/node_modules/brace-expansion/",
+          "packageDependencies": [
+            ["brace-expansion", "npm:5.1.6"],
+            ["balanced-match", "npm:4.0.4"]
           ],
           "linkType": "HARD",
         }]
@@ -9838,6 +9861,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["minimatch", "npm:9.0.3"],
             ["minipass", "npm:7.0.4"],
             ["path-scurry", "npm:1.10.1"]
+          ],
+          "linkType": "HARD",
+        }],
+        ["npm:15.0.8", {
+          "packageLocation": "./.yarn/cache/glob-npm-15.0.8-b33c8f7d37-4320d1a592.zip/node_modules/glob/",
+          "packageDependencies": [
+            ["glob", "npm:15.0.8"],
+            ["minimatch", "npm:11.0.18"],
+            ["path-scurry", "npm:4.1.4"]
           ],
           "linkType": "HARD",
         }],
@@ -14191,6 +14223,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]
       ]],
       ["minimatch", [
+        ["npm:11.0.18", {
+          "packageLocation": "./.yarn/cache/minimatch-npm-11.0.18-0b1c29d559-c8e38834d1.zip/node_modules/minimatch/",
+          "packageDependencies": [
+            ["minimatch", "npm:11.0.18"],
+            ["@isaacs/nonrecursive-glob-match", "npm:1.1.9"],
+            ["brace-expansion", "npm:5.1.6"]
+          ],
+          "linkType": "HARD",
+        }],
         ["npm:3.0.4", {
           "packageLocation": "./.yarn/cache/minimatch-npm-3.0.4-6e76f51c23-66ac295f8a.zip/node_modules/minimatch/",
           "packageDependencies": [
@@ -15962,6 +16003,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "linkType": "HARD",
         }]
       ]],
+      ["package-json-from-dist", [
+        ["npm:1.0.1", {
+          "packageLocation": "./.yarn/cache/package-json-from-dist-npm-1.0.1-4631a88465-58ee9538f2.zip/node_modules/package-json-from-dist/",
+          "packageDependencies": [
+            ["package-json-from-dist", "npm:1.0.1"]
+          ],
+          "linkType": "HARD",
+        }]
+      ]],
       ["pacote", [
         ["npm:11.3.5", {
           "packageLocation": "./.yarn/cache/pacote-npm-11.3.5-a5f591fb50-4fae0b1429.zip/node_modules/pacote/",
@@ -16313,6 +16363,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["path-scurry", "npm:1.10.1"],
             ["lru-cache", "npm:10.0.1"],
             ["minipass", "npm:7.0.4"]
+          ],
+          "linkType": "HARD",
+        }],
+        ["npm:4.1.4", {
+          "packageLocation": "./.yarn/cache/path-scurry-npm-4.1.4-140ec4c0fd-a356c8cd7d.zip/node_modules/path-scurry/",
+          "packageDependencies": [
+            ["path-scurry", "npm:4.1.4"]
           ],
           "linkType": "HARD",
         }]
@@ -17561,6 +17618,15 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageDependencies": [
             ["rimraf", "npm:3.0.2"],
             ["glob", "npm:7.2.0"]
+          ],
+          "linkType": "HARD",
+        }],
+        ["npm:6.1.5", {
+          "packageLocation": "./.yarn/cache/rimraf-npm-6.1.5-8099028e1c-4aba6663fe.zip/node_modules/rimraf/",
+          "packageDependencies": [
+            ["rimraf", "npm:6.1.5"],
+            ["glob", "npm:15.0.8"],
+            ["package-json-from-dist", "npm:1.0.1"]
           ],
           "linkType": "HARD",
         }]
